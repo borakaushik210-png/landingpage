@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart IAS + Assam Down Town University — Civil Services Coaching</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)),
+                url('https://i.ibb.co/60L9gntY/civil-serv.jpg') no-repeat center center fixed;
+    background-size: cover;
+    overflow-x: hidden;
+  }
+
+  .header {
+    text-align: center;
+    padding: 20px 0;
+    background: rgba(0,0,0,0.25);
+  }
+
+  .logo-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo-container img.main-logo {
+    width: 80%;
+    max-width: 800px;
+    height: auto;
+    object-fit: contain;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+    loading: lazy;
+  }
+
+  .logo-container img.main-logo:hover {
+    transform: scale(1.02);
+  }
+
+  .affiliation-img {
+    width: 50%;
+    max-width: 400px;
+    height: auto;
+    margin: 12px auto 20px auto;
+    display: block;
+    border-radius: 8px;
+    opacity: 0.95;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.35);
+    loading: lazy;
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin: 10px 20px 5px 20px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+  }
+
+  .subtitle {
+    font-size: 1rem;
+    margin: 0 20px 20px 20px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+  }
+
+  .hero {
+    text-align: center;
+    margin: 30px 15px;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+    color: #ffd700;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+  }
+
+  .hero p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color: #f0f0f0;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+  }
+
+  .form-wrapper {
+    max-width: 380px;
+    margin: 0 auto 40px auto;
+    background: rgba(255,255,255,0.12);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.35);
+    color: #fff;
+    backdrop-filter: blur(4px);
+  }
+
+  .form-wrapper label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+  }
+
+  .form-wrapper input,
+  .form-wrapper select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 6px;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.85);
+    color: #0a3d62;
+  }
+
+  .form-wrapper input::placeholder {
+    color: #555;
+  }
+
+  .form-wrapper select option {
+    color: #0a3d62;
+    background-color: #fff;
+  }
+
+  .form-wrapper button {
+    width: 100%;
+    padding: 12px;
+    background: #ffd700;
+    color: #0a3d62;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s ease;
+  }
+
+  .form-wrapper button:hover {
+    background: #ffc700;
+  }
+
+  .thank-you {
+    display: none;
+    font-size: 1.1rem;
+    color: #ffd700;
+    margin-top: 15px;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 0.85rem;
+    color: #fff;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+  }
+
+  .footer a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo-container">
+      <img src="https://i.ibb.co/1trKqyXC/1010.jpg" alt="Smart IAS + ADTU Logo" class="main-logo" loading="lazy">
+      <img src="https://i.ibb.co/7Nb71CLB/11.jpg" alt="Affiliation with ADTU" class="affiliation-img" loading="lazy">
+    </div>
+    <h1>Smart IAS Foundation<br>in Collaboration with Assam Down Town University</h1>
+    <p class="subtitle">Civil Services Coaching — Now at Your Campus</p>
+  </header>
+
+  <section class="hero">
+    <h2>Ready to Take the Next Step?</h2>
+    <p>Fill out the form below and our team will get back to you soon.</p>
+
+    <div class="form-wrapper">
+      <form id="registrationForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required placeholder="Your Name" autocomplete="off">
+
+        <label for="whatsapp">Contact (WhatsApp)</label>
+        <input type="tel" id="whatsapp" name="whatsapp" required placeholder="e.g. 7099017111" pattern="\d{10,15}" title="Enter 10-15 digit number" autocomplete="off">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="your.email@example.com" autocomplete="off">
+
+        <label for="department">Department</label>
+        <input type="text" id="department" name="department" required placeholder="Your Department" autocomplete="off">
+
+        <label for="course">Course Interested For</label>
+        <select id="course" name="course" required>
+          <option value="">-- Select --</option>
+          <option value="APSC">APSC</option>
+          <option value="UPSC">UPSC</option>
+        </select>
+
+        <button type="submit">Submit</button>
+      </form>
+      <p class="thank-you" id="thankYouMessage">Thank you! Your response has been recorded.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Powered by <a href="https://smartiasfoundation.com/" target="_blank">smartiasfoundation.com</a></p>
+  </footer>
+
+<script>
+const form = document.getElementById('registrationForm');
+const thankYou = document.getElementById('thankYouMessage');
+
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  
+  const name = document.getElementById('name').value.trim();
+  const whatsapp = document.getElementById('whatsapp').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const department = document.getElementById('department').value.trim();
+  const course = document.getElementById('course').value;
+
+  if(!name || !whatsapp || !email || !department || !course){
+    alert("Please fill all fields before submitting.");
+    return;
+  }
+
+  if(whatsapp.length < 10){
+    alert("WhatsApp number must be at least 10 digits.");
+    return;
+  }
+
+  const formData = new URLSearchParams();
+  formData.append("name", name);
+  formData.append("whatsapp", whatsapp);
+  formData.append("email", email);
+  formData.append("department", department);
+  formData.append("course", course);
+
+  const googleSheetUrl = "https://script.google.com/macros/s/AKfycbyxlSp5ADYqUgS3CSohlxaHm0TIS5Tphp_2Zg3rhf9Jjw6U7PpGibiO0vVnbbEMrv5XeA/exec";
+
+  fetch(googleSheetUrl,{
+    method:"POST",
+    body:formData
+  })
+  .then(res=>res.json())
+  .then(data=>{
+    if(data.result==="success"){
+      form.reset();
+      thankYou.style.display="block";
+      setTimeout(()=>{thankYou.style.display="none";},3000);
+    }else{
+      alert("Error: "+(data.message||"Form submission failed"));
+    }
+  })
+  .catch(err=>{
+    alert("There was an error submitting your form. Please try again.");
+    console.error(err);
+  });
+});
+</script>
+
+</body>
+</html>
